@@ -65,13 +65,13 @@ print("Location:", obj.getLocation())
 ## Sample Output
 ```text
 Enter Name: Ajai
-Enter Age: 21
-Enter Location: Chennai
+Enter Age: 17
+Enter Location: Chidambaram
 
 --- Person Details ---
 Name: Ajai
-Age: 21
-Location: Chennai
+Age: 17
+Location: Chidambaram
 ```
 
 ## Result
